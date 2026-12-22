@@ -1,0 +1,4 @@
+#!/bin/bash
+set -eu
+export OPENBLAS_NUM_THREADS=1
+exec python3 "$(dirname "$0")/../actor/run.py" "$@"

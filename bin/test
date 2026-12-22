@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$(realpath "$0")")/.."
+export PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1
+bin/lemo version
+python3 test_produccion.py
+if [[ ${1:-} == render ]]; then
+  cd LemoRender
+  for suite in demo/test_layers actor/test_rig casting/test_factory air/test_air reuse/test_{sequence,shadows,independence}; do
+    python3 "$suite.py"
+  done
+fi

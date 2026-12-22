@@ -1,0 +1,4 @@
+#!/bin/bash
+set -eu
+export OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1
+exec python3 "$(dirname "$(realpath "$0")")/../lemo.py" "$@"

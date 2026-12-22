@@ -1,0 +1,12 @@
+*.py text eol=lf
+*.sh text eol=lf
+/bin/lemo text eol=lf
+LemoRender/bin/lemo text eol=lf
+/bin/test text eol=lf
+LemoRender/bin/lemo-actor text eol=lf
+*.ttf binary
+*.wav binary
+LemoRender/bin/lemo-render binary
+LemoRender/bin/airpass binary
+LemoRender/rattle-main/** linguist-vendored
+proyectos/304/referencia.json linguist-generated

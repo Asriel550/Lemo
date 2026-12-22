@@ -1,0 +1,14 @@
+{
+ "mat(\"paint\",color=\"#ba6447\") \"area\",size=1.1": "644a5a7038db27339faba68e374c04ca363193cacc4310b6f5a058eb8e5f52ef",
+ "mat(\"paint\",color=\"#ba6447\") \"point\",radius=.07": "f5b3a241dac3212d95d33cb347021afa0f192f28fbb7446bf1878aa254043adb",
+ "mat(\"paint\",color=\"#ba6447\") \"spot\",angle=88": "16a0d0e08897c201fc30f90e75098c94a7a77f6869af701cd4f51b593aabc7cb",
+ "mat(\"glass\") \"area\",size=1.1": "2c63f70def5929a622b0a40fa9073e6b71101ca53bbc85eb3b081198bcc191ef",
+ "mat(\"glass\") \"point\",radius=.07": "e3cd0e9305e84a4f7fba953e5aa9bd61fdc04d59fe72e62f758855d7a9dc34da",
+ "mat(\"glass\") \"spot\",angle=88": "a512091298c68bc946bdee84ecf7cdf1c42042f35545125cfcd39266b3788bbf",
+ "mat(\"veil\",alpha=.4) \"area\",size=1.1": "6b2f8d95e5448a13793fa83097c73cb6a89479d02d288aac74811de1508d1a9a",
+ "mat(\"veil\",alpha=.4) \"point\",radius=.07": "22d945e172d71c263556877d8a65425e1d24d8baf3a257c1e44a6d8a9c2acb2e",
+ "mat(\"veil\",alpha=.4) \"spot\",angle=88": "8a56acd13b08fd871a3c85ae53687136c61708e63e6f80f58b3e13a7fca25422",
+ "mat(\"plastic\",roughness=.12) \"area\",size=1.1": "f8d183141d5fafe9ef02735a40594e9294f1b9e5d276cab687481ca345007642",
+ "mat(\"plastic\",roughness=.12) \"point\",radius=.07": "31d6782c085641cc288f874ac423a53c2da2e464c5a43c85f28a8ec0b881a769",
+ "mat(\"plastic\",roughness=.12) \"spot\",angle=88": "509a95ce88e6f5702f7e6baaf813e0ec13bf472392ac07d6c8bcfc065b7c8209"
+}

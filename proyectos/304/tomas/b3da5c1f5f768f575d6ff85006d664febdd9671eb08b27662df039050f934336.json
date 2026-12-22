@@ -1,0 +1,7 @@
+{
+  "modelo": "gemini-3.8-flash-tts",
+  "voz": "voice_uirpgtx5pqby",
+  "solicitud": "b3da5c1f5f768f575d6ff85006d664febdd9671eb08b27662df039050f934336",
+  "segundos": 8.68,
+  "sha256": "35bcc73559a78a0d7afdc50290355a1c421c66c9c86be568bdb3103403b37f32"
+}

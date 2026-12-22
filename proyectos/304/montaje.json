@@ -1,0 +1,19 @@
+{
+ "version":"1.0","titulo":"No parpadees","renderer":"pasillo304","fps":16,"width":324,"spp":5,
+ "perfil":"deep","actor":"irene","jobs":2,"threads":4,
+ "shots":[
+  {"id":"silueta","in":0,"out":40,"source":0,"accion":"Irene avanza con su linterna y una figura aparece detrás de ella"},
+  {"id":"mirada","in":40,"out":66,"source":40,"accion":"Irene mira de reojo mientras el narrador da la regla"},
+  {"id":"charco","in":66,"out":104,"source":66,"accion":"La figura sigue al fondo del pasillo hasta que la luz falla"},
+  {"id":"salida","in":104,"out":132,"source":104,"accion":"La máscara ocupa el lugar del espectador"}
+ ],
+ "voz":{"perfil":"principal","estilo":"Narrador masculino joven de español latino neutro. Es un relato de terror íntimo para auriculares. Habla cerca del micrófono con voz natural, firme y contenida. La pregunta inicial es urgente y clara. Explica la regla en voz baja de corrido. Acentúa la advertencia No parpadees. Di la última palabra muy despacio, casi en un susurro, como si acabaras de descubrir al oyente. No añadas palabras, música ni efectos. Separa las cuatro frases con pausas de medio segundo y mantén un ritmo ágil dentro de cada frase."},
+ "guion":[
+  {"start":0.08,"end":2.33,"texto":"¿Ves al hombre detrás de Irene?","sub":["¿Ves al hombre detrás de Irene?"]},
+  {"start":2.45,"end":4.91,"texto":"Solo se mueve cuando cierras los ojos.","sub":["Solo se mueve","cuando cierras los ojos"]},
+  {"start":5.12,"end":6.10,"texto":"No parpadees.","sub":["No parpadees"]},
+  {"start":7.12,"end":8.22,"texto":"Parpadeaste.","sub":["Parpadeaste"]}
+ ],
+ "audio":{"ambiente":"pasillo304","base_db":-3,"duck_db":-6,"voz_db":-16.5},
+ "apagones":[[101,103]],"fundido":3,"negro":8,"verificar_304":true
+}

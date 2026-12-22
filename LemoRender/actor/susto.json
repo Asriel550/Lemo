@@ -1,0 +1,7 @@
+[
+  {"f":0,"pose":"buscar","cara":"sospecha","ojos":4},
+  {"f":6,"pose":"escuchar","cara":"escucha","ojos":-5},
+  {"f":9,"pose":"cubrirse","cara":"terror","ojos":-5,"parpado":1},
+  {"f":12,"pose":"guardia","cara":"alarma","ojos":-4},
+  {"f":16,"pose":"guardia","cara":"tension","ojos":2,"ajustes":{"palma":0.7}}
+]

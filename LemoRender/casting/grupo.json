@@ -1,0 +1,43 @@
+[
+  {
+    "actor": "tomas",
+    "at": [
+      -0.755,
+      1.1
+    ],
+    "heading": 12,
+    "gaze": 10,
+    "frame": 37
+  },
+  {
+    "actor": "irene",
+    "torch": true,
+    "at": [
+      -0.336,
+      -0.025
+    ],
+    "heading": -2,
+    "gaze": 22,
+    "frame": 34
+  },
+  {
+    "actor": "nadia",
+    "at": [
+      0.285,
+      0.395
+    ],
+    "heading": -8,
+    "gaze": -9,
+    "frame": 39
+  },
+  {
+    "actor": "bruno",
+    "at": [
+      0.753,
+      1.2
+    ],
+    "heading": -26,
+    "gaze": -30,
+    "frame": 37
+  }
+]

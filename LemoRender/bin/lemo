@@ -1,0 +1,7 @@
+#!/bin/bash
+set -eu
+export OPENBLAS_NUM_THREADS=1
+if [[ ${1:-} == sequence ]]; then shift; exec python3 "$(dirname "$0")/../reuse/take.py" "$@";fi
+if [[ ${1:-} == air ]]; then shift; exec python3 "$(dirname "$0")/../air/cli.py" "$@";fi
+if [[ ${1:-} == group ]]; then shift; exec python3 "$(dirname "$0")/../casting/company.py" "$@";fi
+exec python3 "$(dirname "$0")/../casting/lemo.py" "$@"
